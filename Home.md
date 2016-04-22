@@ -6,16 +6,14 @@ Module này cũng có thể làm FRONTEND nếu hệ thống có sử dụng [Vi
 
 
 ## Nội dung
-1. [[Bắt đầu với OpenCPS]]
-1. [[Cài đặt sử dụng OpenCPS]]
-1. [[Kiến trúc nghiệp vụ OpenCPS]]
-1. [[Kiến trúc ứng dụng OpenCPS]]
-1. [[Quy trình phát triển trong dự án OpenCPS]]
-1. [[Lộ trình phát triển OpenCPS]]
-1. [[Phân tích thiết kế phần mềm OpenCPS]]
+1. [[Cài đặt Module]]
+1. [[Kiến trúc nghiệp vụ Module]]
+1. [[Kiến trúc ứng dụng Module]]
+1. [[Quy trình phát triển trong dự án]]
+1. [[Lộ trình phát triển Module]]
+1. [[Phân tích thiết kế phần mềm Module]]
 1. [[Hướng dẫn phát triển phần mềm]]
 1. [[Quy tắc làm việc trên kho mã nguồn Github]]
-1. [[Quy tắc viết mã nguồn OpenCPS]]
 1. [[Gặp gỡ trao đổi (meetups)]]
 1. [[Thành viên cộng đồng]]
 1. [[Các kênh thông tin liên lạc và quy định]]
