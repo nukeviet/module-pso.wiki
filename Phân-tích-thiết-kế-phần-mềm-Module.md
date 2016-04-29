@@ -1,4 +1,9 @@
-####Mô đun quản lý người dùng cán bộ 
+####Mô đun quản lý người dùng cán bộ
+Quản lý cơ cấu tổ chức trong cơ quan nhà nước bao gồm các thông tin sau
+* Các cơ quan, đơn vị trong cây phân cấp tổ chức
+* Các vị trí, chức danh việc làm trực thuộc mỗi đơn vị
+* Cán bộ đảm nhiệm cho mỗi chức danh vị trí việc làm của đơn vị
+
 Sử dụng module: http://webnhanh.vn/vi/nvresources/addon/Module-co-cau-to-chuc-191/
 
 ####Mô đun quản lý tài khoản công dân, tổ chức
